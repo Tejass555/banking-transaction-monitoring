@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "Project2ADF2026"
+		},
+		"ls_banking_adb_accessToken": {
+			"value": ""
+		},
+		"ADLSsink_properties_typeProperties_url": {
+			"value": "https://project2adls2026.dfs.core.windows.net/"
+		},
+		"SqlDatabaseSource_properties_typeProperties_server": {
+			"value": "sqlserverproject22.database.windows.net"
+		},
+		"SqlDatabaseSource_properties_typeProperties_database": {
+			"value": "sqldatabase"
+		},
+		"ls_banking_adb_properties_typeProperties_existingClusterId": {
+			"value": "1125-095518-2hjc4pzv"
+		}
+	}
+}
