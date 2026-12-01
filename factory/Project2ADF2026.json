@@ -1,0 +1,16 @@
+{
+	"name": "Project2ADF2026",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "301d4ff6-98d5-4e75-ac9b-e2ddf6a8d476",
+		"tenantId": "06a54dbb-d339-4149-b1e7-5dc6109c7a15"
+	}
+}
